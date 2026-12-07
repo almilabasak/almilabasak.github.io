@@ -12,7 +12,7 @@ toc:
 ---
 
 <div class="text-center">
-  <a href="/assets/pdf/CV.pdf" class="btn btn-primary" target="_blank">Download CV</a>
+  <a href="/assets/pdf/Basak_CV.pdf" class="btn btn-primary" target="_blank">Download CV</a>
 </div>
 
 <div class="embed-responsive" style="height: 800px;">
